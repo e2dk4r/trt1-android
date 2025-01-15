@@ -1,0 +1,6 @@
+*.keystore
+*.apk
+*.apk.idsig
+*.map
+makecapk/
+AndroidManifest.xml
